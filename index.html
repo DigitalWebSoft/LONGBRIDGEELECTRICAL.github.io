@@ -1,0 +1,1012 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LONGBRIDGE ELECTRICAL SERVICES LTD | Electrical Services in Birmingham</title>
+  <meta name="description" content="LONGBRIDGE ELECTRICAL SERVICES LTD provides professional residential and commercial electrical services in Birmingham and surrounding areas.">
+  <style>
+    :root {
+      --navy: #0b1f3a;
+      --navy-2: #12345a;
+      --ink: #162235;
+      --muted: #657287;
+      --line: #dbe2ea;
+      --soft: #f3f6f9;
+      --white: #ffffff;
+      --amber: #f4a51c;
+      --amber-2: #ffd166;
+      --green: #1f7a5b;
+      --shadow: 0 18px 45px rgba(11, 31, 58, 0.12);
+      --radius: 8px;
+      --max: 1180px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.6;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    p { margin: 0 0 18px; }
+
+    .top-strip {
+      background: var(--navy);
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 14px;
+    }
+
+    .top-strip-inner,
+    .nav-inner,
+    .section-inner,
+    .footer-inner {
+      width: min(var(--max), calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .top-strip-inner {
+      min-height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-inner {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      min-width: 250px;
+    }
+
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 7px;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 58%, var(--amber) 58%, var(--amber) 100%);
+      color: var(--white);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      letter-spacing: 0;
+      flex: 0 0 auto;
+    }
+
+    .brand-title {
+      font-size: 15px;
+      line-height: 1.2;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: 0;
+    }
+
+    .brand-subtitle {
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 3px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .nav-links a {
+      padding: 10px 12px;
+      border-radius: 6px;
+      color: var(--navy);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus {
+      background: var(--soft);
+      outline: none;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 520px;
+      padding: 0;
+      color: var(--white);
+      background:
+        linear-gradient(90deg, rgba(5, 18, 35, 0.94) 0%, rgba(7, 22, 42, 0.87) 43%, rgba(8, 24, 46, 0.45) 72%, rgba(8, 24, 46, 0.25) 100%),
+        url("assets/longbridge-hero.png") center right / cover no-repeat;
+      display: grid;
+      align-items: center;
+    }
+
+    .hero-inner {
+      width: min(var(--max), calc(100% - 40px));
+      margin: 0 auto;
+      padding: 36px 0 32px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 18px;
+      color: var(--amber-2);
+      font-weight: 800;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 34px;
+      height: 3px;
+      background: var(--amber);
+      border-radius: 999px;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      line-height: 1.12;
+      color: var(--navy);
+      letter-spacing: 0;
+    }
+
+    .hero h1 {
+      max-width: 1080px;
+      color: var(--white);
+      font-size: clamp(34px, 4.2vw, 48px);
+      font-weight: 900;
+    }
+
+    .hero h1 span {
+      display: block;
+      margin-top: 14px;
+      color: var(--amber-2);
+      font-size: clamp(23px, 2.7vw, 32px);
+      font-weight: 800;
+    }
+
+    .hero-copy {
+      max-width: 680px;
+      margin-top: 18px;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 18px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 22px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 22px;
+      border-radius: 7px;
+      border: 1px solid transparent;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: var(--amber);
+      color: #111827;
+      box-shadow: 0 16px 28px rgba(244, 165, 28, 0.23);
+    }
+
+    .btn-secondary {
+      border-color: rgba(255, 255, 255, 0.35);
+      color: var(--white);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .hero-details {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      max-width: 760px;
+    }
+
+    .detail-box {
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.1);
+      padding: 12px;
+      border-radius: var(--radius);
+    }
+
+    .detail-label {
+      display: block;
+      color: var(--amber-2);
+      font-size: 12px;
+      text-transform: uppercase;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      margin-bottom: 5px;
+    }
+
+    section {
+      padding: 86px 0;
+      scroll-margin-top: 96px;
+    }
+
+    .section-soft { background: var(--soft); }
+    .section-navy {
+      background: var(--navy);
+      color: rgba(255, 255, 255, 0.86);
+    }
+
+    .section-navy h2,
+    .section-navy h3 { color: var(--white); }
+
+    .section-kicker {
+      color: var(--amber);
+      font-size: 13px;
+      text-transform: uppercase;
+      font-weight: 900;
+      letter-spacing: 0.1em;
+      margin-bottom: 11px;
+    }
+
+    .section-heading {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(280px, 0.7fr);
+      gap: 42px;
+      align-items: end;
+      margin-bottom: 42px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(30px, 4vw, 46px);
+      max-width: 750px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 17px;
+      margin: 0;
+    }
+
+    .section-navy .section-heading p,
+    .section-navy p { color: rgba(255, 255, 255, 0.78); }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 360px;
+      gap: 34px;
+      align-items: start;
+    }
+
+    .panel {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 30px;
+    }
+
+    .fact-list {
+      display: grid;
+      gap: 16px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .fact-list li {
+      display: grid;
+      grid-template-columns: 38px 1fr;
+      gap: 13px;
+      align-items: start;
+    }
+
+    .icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 7px;
+      display: grid;
+      place-items: center;
+      background: #fff3d8;
+      color: #7a4b00;
+      font-weight: 900;
+      flex: 0 0 auto;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      min-height: 238px;
+      padding: 24px;
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+    }
+
+    .service-card h3 {
+      margin: 18px 0 10px;
+      font-size: 20px;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      margin: 0;
+      font-size: 15px;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(320px, 0.75fr);
+      gap: 42px;
+      align-items: center;
+    }
+
+    .feature-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin: 26px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .feature-list li,
+    .area-list li,
+    .why-list li {
+      position: relative;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      padding: 13px 14px 13px 40px;
+      font-weight: 700;
+    }
+
+    .section-navy .feature-list li,
+    .section-navy .why-list li {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.14);
+      color: var(--white);
+    }
+
+    .feature-list li::before,
+    .area-list li::before,
+    .why-list li::before {
+      content: "";
+      position: absolute;
+      left: 16px;
+      top: 19px;
+      width: 9px;
+      height: 9px;
+      background: var(--amber);
+      border-radius: 2px;
+    }
+
+    .visual {
+      min-height: 360px;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(219, 226, 234, 0.7);
+      background:
+        linear-gradient(135deg, rgba(11, 31, 58, 0.86), rgba(18, 52, 90, 0.72)),
+        radial-gradient(circle at 20% 25%, rgba(244, 165, 28, 0.9) 0 3px, transparent 4px),
+        repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.12) 0 2px, transparent 2px 28px),
+        linear-gradient(135deg, #172947, #07172a);
+      display: grid;
+      align-content: end;
+      padding: 28px;
+      color: var(--white);
+    }
+
+    .visual h3 {
+      color: var(--white);
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .visual p {
+      color: rgba(255, 255, 255, 0.82);
+      margin: 0;
+    }
+
+    .repair-band {
+      border-left: 6px solid var(--amber);
+      background: var(--white);
+      padding: 30px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      font-size: 20px;
+      color: var(--navy);
+    }
+
+    .area-list,
+    .why-list {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .why-list {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    details {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    details p {
+      margin: 12px 0 0;
+      color: var(--muted);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.78fr 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .contact-card {
+      background: var(--navy);
+      color: var(--white);
+      border-radius: var(--radius);
+      padding: 30px;
+      box-shadow: var(--shadow);
+    }
+
+    .contact-card h3 { color: var(--white); margin-bottom: 16px; }
+    .contact-card p { color: rgba(255, 255, 255, 0.82); }
+
+    .form {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    label {
+      display: grid;
+      gap: 7px;
+      font-weight: 800;
+      color: var(--navy);
+      font-size: 14px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      min-height: 46px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 11px 12px;
+      font: inherit;
+      color: var(--ink);
+      background: #fff;
+    }
+
+    textarea { min-height: 132px; resize: vertical; }
+    .full { grid-column: 1 / -1; }
+
+    .form-note {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 14px 0 0;
+    }
+
+    .privacy {
+      background: var(--white);
+      border-top: 1px solid var(--line);
+    }
+
+    .privacy .panel {
+      box-shadow: none;
+    }
+
+    .site-footer {
+      background: #07172a;
+      color: rgba(255, 255, 255, 0.8);
+      padding: 40px 0;
+    }
+
+    .footer-inner {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .footer-links a:hover { color: var(--amber-2); }
+
+    @media (max-width: 980px) {
+      .section-heading,
+      .about-grid,
+      .split,
+      .contact-grid,
+      .footer-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .area-list,
+      .why-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .nav-inner { align-items: flex-start; flex-direction: column; padding: 16px 0; }
+      .nav-links { justify-content: flex-start; }
+    }
+
+    @media (max-width: 640px) {
+      .top-strip-inner,
+      .nav-inner,
+      .section-inner,
+      .footer-inner,
+      .hero-inner {
+        width: min(100% - 28px, var(--max));
+      }
+
+      .hero {
+        min-height: auto;
+        background:
+          linear-gradient(180deg, rgba(5, 18, 35, 0.96) 0%, rgba(7, 22, 42, 0.9) 58%, rgba(8, 24, 46, 0.72) 100%),
+          url("assets/longbridge-hero.png") center right / cover no-repeat;
+      }
+
+      .hero-inner {
+        padding: 24px 0 28px;
+      }
+
+      .hero h1 {
+        font-size: 26px;
+      }
+
+      .hero h1 span {
+        margin-top: 8px;
+        font-size: 19px;
+      }
+
+      .hero-copy {
+        margin-top: 14px;
+        font-size: 15px;
+      }
+
+      .actions {
+        margin-top: 16px;
+      }
+
+      .hero-details {
+        margin-top: 16px;
+      }
+
+      .detail-box {
+        padding: 10px;
+      }
+
+      section { padding: 62px 0; }
+      .hero { padding: 0; }
+      .top-strip { display: none; }
+      .hero-details,
+      .grid,
+      .feature-list,
+      .area-list,
+      .why-list,
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-card { min-height: auto; }
+      .footer-links { justify-content: flex-start; }
+      .brand { min-width: 0; }
+      .brand-title { font-size: 14px; }
+      .nav-inner { gap: 12px; }
+      .nav-links {
+        width: 100%;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding-bottom: 4px;
+      }
+      .nav-links a {
+        flex: 0 0 auto;
+        padding: 8px 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-strip">
+    <div class="top-strip-inner">
+      <span>215 Thurlestone Road, Birmingham, B31 4PA, United Kingdom</span>
+      <span>D-U-N-S® Number: 231604093</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="LONGBRIDGE ELECTRICAL SERVICES LTD home">
+        <span class="brand-mark">LB</span>
+        <span>
+          <span class="brand-title">LONGBRIDGE ELECTRICAL SERVICES LTD</span>
+          <span class="brand-subtitle">Reliable Electrical Services in Birmingham</span>
+        </span>
+      </a>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#areas">Areas</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="eyebrow">Birmingham Electrical Company</div>
+        <h1>LONGBRIDGE ELECTRICAL SERVICES LTD <span>Professional Electrical Services in Birmingham</span></h1>
+        <p class="hero-copy">Providing reliable residential, commercial, maintenance and electrical support services across Birmingham and surrounding areas.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#contact">Request a Quote</a>
+          <a class="btn btn-secondary" href="#services">View Services</a>
+        </div>
+        <div class="hero-details" aria-label="Company details">
+          <div class="detail-box">
+            <span class="detail-label">Address</span>
+            215 Thurlestone Road, Birmingham, B31 4PA, United Kingdom
+          </div>
+          <div class="detail-box">
+            <span class="detail-label">Company Reference</span>
+            D-U-N-S® Number: 231604093
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="section-inner">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">About Us</div>
+            <h2>Practical, well-organised electrical support from a Birmingham-based company.</h2>
+          </div>
+          <p>LONGBRIDGE ELECTRICAL SERVICES LTD presents a clear, dependable and professional point of contact for electrical services Birmingham clients can discuss with confidence.</p>
+        </div>
+
+        <div class="about-grid">
+          <div>
+            <p>LONGBRIDGE ELECTRICAL SERVICES LTD is an electrical services company based in Birmingham, United Kingdom. The company provides practical, reliable and well-organised electrical support for residential and commercial clients across Birmingham and the surrounding West Midlands area.</p>
+            <p>The focus is on clear communication, careful work, dependable service and long-term customer relationships. Whether a client needs help with a home repair, lighting improvement, commercial maintenance requirement or safety-focused review, the aim is to understand the issue properly and explain the available next steps in plain language.</p>
+            <p>As a Birmingham electrical company, LONGBRIDGE ELECTRICAL SERVICES LTD is positioned to support homeowners, private clients, landlords, property managers, shops, offices and small businesses with a professional service approach. The company avoids unnecessary complication and keeps attention on practical electrical work, tidy presentation and responsive communication.</p>
+          </div>
+          <aside class="panel" aria-label="Company facts">
+            <ul class="fact-list">
+              <li><span class="icon">01</span><span><strong>Company</strong><br>LONGBRIDGE ELECTRICAL SERVICES LTD</span></li>
+              <li><span class="icon">02</span><span><strong>Location</strong><br>215 Thurlestone Road, Birmingham, B31 4PA</span></li>
+              <li><span class="icon">03</span><span><strong>Coverage</strong><br>Birmingham and surrounding West Midlands areas</span></li>
+              <li><span class="icon">04</span><span><strong>D-U-N-S®</strong><br>231604093</span></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-soft" id="services">
+      <div class="section-inner">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">Services</div>
+            <h2>Residential, commercial, repair and maintenance electrical services.</h2>
+          </div>
+          <p>Structured service categories make the site easy to adapt in Google Sites and help customers quickly find the right electrical support.</p>
+        </div>
+
+        <div class="grid">
+          <article class="service-card"><span class="icon">H</span><h3>Residential Electrical Work</h3><p>Electrical support for homes, apartments, rental properties and private clients.</p></article>
+          <article class="service-card"><span class="icon">B</span><h3>Commercial Electrical Services</h3><p>Support for offices, shops, small businesses, commercial spaces and property managers.</p></article>
+          <article class="service-card"><span class="icon">R</span><h3>Electrical Repairs</h3><p>Fault finding, repairs, replacement of electrical components and general troubleshooting.</p></article>
+          <article class="service-card"><span class="icon">L</span><h3>Lighting Installation</h3><p>Indoor lighting, outdoor lighting, LED upgrades and practical lighting improvements.</p></article>
+          <article class="service-card"><span class="icon">M</span><h3>Electrical Maintenance</h3><p>Ongoing maintenance support for properties and businesses.</p></article>
+          <article class="service-card"><span class="icon">S</span><h3>Safety Checks &amp; Inspections</h3><p>Visual checks, condition reports, safety-focused electrical reviews and practical recommendations.</p></article>
+          <article class="service-card"><span class="icon">C</span><h3>Consumer Unit &amp; Wiring Support</h3><p>Support with wiring, fuse boards, consumer units and related electrical systems.</p></article>
+          <article class="service-card"><span class="icon">U</span><h3>Emergency Electrical Support</h3><p>Urgent electrical assistance where available, with clear communication and practical next steps.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="residential">
+      <div class="section-inner split">
+        <div>
+          <div class="section-kicker">Residential Electrical Services</div>
+          <h2>Reliable help for homes, rental properties and private clients.</h2>
+          <p>Residential electrical services Birmingham customers often need should be handled with care, clear communication and respect for the property. LONGBRIDGE ELECTRICAL SERVICES LTD can support common domestic electrical requirements, from repairs and lighting upgrades to wiring support and practical safety checks.</p>
+          <ul class="feature-list">
+            <li>Home electrical repairs</li>
+            <li>Lighting upgrades</li>
+            <li>Socket and switch replacement</li>
+            <li>Garden and outdoor electrical work</li>
+            <li>Wiring support</li>
+            <li>Electrical safety checks</li>
+            <li>Landlord and property support</li>
+          </ul>
+        </div>
+        <div class="visual">
+          <h3>Home-focused electrical care</h3>
+          <p>Careful work, tidy presentation and practical support for day-to-day domestic electrical needs.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-navy" id="commercial">
+      <div class="section-inner split">
+        <div class="visual">
+          <h3>Commercial support</h3>
+          <p>Organised electrical help for workplaces, shops, smaller commercial spaces and property portfolios.</p>
+        </div>
+        <div>
+          <div class="section-kicker">Commercial Electrical Services</div>
+          <h2>Electrical support for businesses and managed properties.</h2>
+          <p>Commercial electrical services Birmingham clients request may involve planned maintenance, lighting improvements, fault finding or practical support across offices, retail spaces and small business premises. The emphasis is on minimising disruption and agreeing sensible next steps.</p>
+          <ul class="feature-list">
+            <li>Office electrical maintenance</li>
+            <li>Shop and retail electrical support</li>
+            <li>Lighting improvements</li>
+            <li>Electrical fault finding</li>
+            <li>Scheduled maintenance</li>
+            <li>Small business electrical support</li>
+            <li>Property management support</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-soft" id="maintenance">
+      <div class="section-inner">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">Maintenance &amp; Repairs</div>
+            <h2>Clear fault finding, practical repairs and planned maintenance.</h2>
+          </div>
+          <p>Electrical repairs Birmingham customers rely on should be explained clearly and carried out with a careful, organised approach.</p>
+        </div>
+        <div class="repair-band">
+          Electrical issues can disrupt homes and businesses. LONGBRIDGE ELECTRICAL SERVICES LTD focuses on identifying the issue clearly, explaining the available options and completing practical repair or maintenance work with care.
+        </div>
+      </div>
+    </section>
+
+    <section id="safety">
+      <div class="section-inner split">
+        <div>
+          <div class="section-kicker">Safety &amp; Inspections</div>
+          <h2>A safety-first approach to electrical review and recommendations.</h2>
+          <p>Electrical safety is important for homeowners, landlords, property managers and business premises. LONGBRIDGE ELECTRICAL SERVICES LTD can support safety-focused electrical checks, visual reviews and practical recommendations.</p>
+          <p>Where formal certification or specialist inspection is required, this should be discussed before work begins. This site does not make any claim of a specific registration, approval body or certification status unless that information is separately confirmed by the company.</p>
+        </div>
+        <div class="panel">
+          <ul class="fact-list">
+            <li><span class="icon">✓</span><span><strong>Visual reviews</strong><br>Practical observations for homes and small commercial spaces.</span></li>
+            <li><span class="icon">✓</span><span><strong>Clear notes</strong><br>Plain-language discussion of concerns and next steps.</span></li>
+            <li><span class="icon">✓</span><span><strong>Safety focus</strong><br>Careful attention to visible condition, usability and practical risks.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-soft" id="areas">
+      <div class="section-inner">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">Areas We Serve</div>
+            <h2>Longbridge electrical services for Birmingham and the West Midlands.</h2>
+          </div>
+          <p>The company is based in Birmingham and can present services for the surrounding local area in a simple, Google Sites-friendly format.</p>
+        </div>
+        <ul class="area-list">
+          <li>Birmingham</li>
+          <li>Longbridge</li>
+          <li>Northfield</li>
+          <li>Rednal</li>
+          <li>Rubery</li>
+          <li>Selly Oak</li>
+          <li>Kings Norton</li>
+          <li>West Heath</li>
+          <li>Bournville</li>
+          <li>South Birmingham</li>
+          <li>West Midlands</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section-navy" id="why">
+      <div class="section-inner">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">Why Choose Us</div>
+            <h2>A professional presentation built around trust, clarity and local service.</h2>
+          </div>
+          <p>The language is intentionally measured, avoiding unsupported claims while still giving customers confidence in the service approach.</p>
+        </div>
+        <ul class="why-list">
+          <li>Birmingham-based company</li>
+          <li>Clear communication</li>
+          <li>Practical electrical support</li>
+          <li>Residential and commercial experience</li>
+          <li>Careful and organised work</li>
+          <li>Flexible service approach</li>
+          <li>Local knowledge</li>
+          <li>Professional presentation</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section-soft" id="faq">
+      <div class="section-inner">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">FAQ</div>
+            <h2>Frequently asked questions.</h2>
+          </div>
+          <p>Concise answers for common enquiries about electrical maintenance Birmingham, repairs, residential work and commercial support.</p>
+        </div>
+        <div class="faq-list">
+          <details open><summary>What areas do you cover?</summary><p>LONGBRIDGE ELECTRICAL SERVICES LTD is based in Birmingham and can present services across Birmingham and nearby West Midlands areas, including Longbridge, Northfield, Rednal, Rubery, Kings Norton and surrounding locations.</p></details>
+          <details><summary>Do you work with both residential and commercial clients?</summary><p>Yes. The site presents support for homeowners, private clients, landlords, property managers, offices, shops, small businesses and commercial spaces.</p></details>
+          <details><summary>Can you help with electrical repairs?</summary><p>The company can present electrical repairs Birmingham customers may need, including fault finding, replacement of electrical components and general troubleshooting. The exact scope should be discussed when making an enquiry.</p></details>
+          <details><summary>Do you provide lighting installation?</summary><p>Lighting support can include indoor lighting, outdoor lighting, LED upgrades and practical lighting improvements for homes or business premises.</p></details>
+          <details><summary>Can you support landlords or property managers?</summary><p>Yes. The service pages include landlord and property management support, including maintenance, repairs, visual reviews and planned electrical help for managed properties.</p></details>
+          <details><summary>Do you offer emergency electrical support?</summary><p>Emergency electrical support can be presented where available. Customers should provide the issue, location and urgency so the company can confirm whether assistance is possible and advise on practical next steps.</p></details>
+          <details><summary>Can I request a quote?</summary><p>Yes. Customers can request a quote by providing their contact details, service required, property type, location and a clear description of the issue or planned work.</p></details>
+          <details><summary>What information should I provide when contacting you?</summary><p>It is useful to include your name, phone number, email address, property address or area, the type of service required, any relevant photos if available, and whether the request is urgent or planned.</p></details>
+          <details><summary>Do you cover Birmingham only?</summary><p>The primary location is Birmingham, but the site also presents surrounding areas such as Longbridge, Northfield, Rednal, Rubery, Selly Oak, Kings Norton, West Heath, Bournville, South Birmingham and the wider West Midlands.</p></details>
+          <details><summary>Can you help with ongoing maintenance?</summary><p>Yes. Ongoing electrical maintenance Birmingham clients may need can be presented for homes, rental properties, offices, retail spaces and small businesses, subject to availability and the agreed scope of work.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-inner">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">Contact</div>
+            <h2>Request a quote or discuss your electrical service requirement.</h2>
+          </div>
+          <p>This visual contact form is suitable for a static site. In Google Sites, it can be replaced with an embedded Google Form for live submissions.</p>
+        </div>
+
+        <div class="contact-grid">
+          <aside class="contact-card">
+            <h3>LONGBRIDGE ELECTRICAL SERVICES LTD</h3>
+            <p>215 Thurlestone Road<br>Birmingham<br>B31 4PA<br>United Kingdom</p>
+            <p><strong>D-U-N-S® Number:</strong><br>231604093</p>
+          </aside>
+
+          <form class="form" action="#" method="post">
+            <div class="form-grid">
+              <label>Name<input type="text" name="name" placeholder="Your name"></label>
+              <label>Email<input type="email" name="email" placeholder="you@example.com"></label>
+              <label>Phone<input type="tel" name="phone" placeholder="Phone number"></label>
+              <label>Service Required
+                <select name="service">
+                  <option>Residential electrical services</option>
+                  <option>Commercial electrical services</option>
+                  <option>Electrical repairs</option>
+                  <option>Lighting installation</option>
+                  <option>Electrical maintenance</option>
+                  <option>Safety checks and inspections</option>
+                </select>
+              </label>
+              <label class="full">Message<textarea name="message" placeholder="Tell us about the property, location, issue and preferred timing."></textarea></label>
+            </div>
+            <button class="btn btn-primary" type="button">Submit Enquiry</button>
+            <p class="form-note">Static website note: connect this area to Google Forms, email routing or another enquiry tool when publishing.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="privacy" id="privacy">
+      <div class="section-inner">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">Privacy Policy</div>
+            <h2>Simple privacy information for website enquiries.</h2>
+          </div>
+          <p>This plain-language policy is written for a small company website and can be adapted before publishing.</p>
+        </div>
+        <div class="panel">
+          <p>LONGBRIDGE ELECTRICAL SERVICES LTD may collect contact details when users submit an enquiry through this website or an embedded enquiry form. This may include a name, email address, phone number, service requirement and message.</p>
+          <p>These details are used only to respond to the enquiry, discuss the requested service and provide practical follow-up where appropriate. The company does not need sensitive personal information for a general website enquiry, and visitors should avoid sending unnecessary confidential details through a contact form.</p>
+          <p>If this website is adapted for Google Sites, any embedded Google Form or third-party contact tool may have its own privacy settings and data handling options. The site owner should review those settings before publishing.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>LONGBRIDGE ELECTRICAL SERVICES LTD</strong><br>
+        215 Thurlestone Road, Birmingham, B31 4PA, United Kingdom<br>
+        D-U-N-S® Number: 231604093<br>
+        © 2026 LONGBRIDGE ELECTRICAL SERVICES LTD. All rights reserved.
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <a href="#privacy">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
