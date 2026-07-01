@@ -939,7 +939,7 @@
             <div class="section-kicker">Contact</div>
             <h2>Request a quote or discuss your electrical service requirement.</h2>
           </div>
-          <p>This visual contact form is suitable for a static site. In Google Sites, it can be replaced with an embedded Google Form for live submissions.</p>
+          <p>Use the form below to send an enquiry. On GitHub Pages, submissions are handled through a static form endpoint and delivered to the company email address.</p>
         </div>
 
         <div class="contact-grid">
@@ -949,13 +949,19 @@
             <p><strong>D-U-N-S® Number:</strong><br>231604093</p>
           </aside>
 
-          <form class="form" action="#" method="post">
+          <form class="form" action="https://formsubmit.co/marshalljaiden35@gmail.com" method="post">
+            <input type="hidden" name="_subject" value="New enquiry from LONGBRIDGE ELECTRICAL SERVICES LTD website">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="true">
+            <input type="hidden" name="_next" id="form-next-url" value="">
+            <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
             <div class="form-grid">
-              <label>Name<input type="text" name="name" placeholder="Your name"></label>
-              <label>Email<input type="email" name="email" placeholder="you@example.com"></label>
-              <label>Phone<input type="tel" name="phone" placeholder="Phone number"></label>
+              <label>Name<input type="text" name="name" placeholder="Your name" autocomplete="name" required></label>
+              <label>Email<input type="email" name="email" placeholder="you@example.com" autocomplete="email" required></label>
+              <label>Phone<input type="tel" name="phone" placeholder="Phone number" autocomplete="tel"></label>
               <label>Service Required
-                <select name="service">
+                <select name="service" required>
+                  <option value="">Select a service</option>
                   <option>Residential electrical services</option>
                   <option>Commercial electrical services</option>
                   <option>Electrical repairs</option>
@@ -964,10 +970,11 @@
                   <option>Safety checks and inspections</option>
                 </select>
               </label>
-              <label class="full">Message<textarea name="message" placeholder="Tell us about the property, location, issue and preferred timing."></textarea></label>
+              <label class="full">Message<textarea name="message" placeholder="Tell us about the property, location, issue and preferred timing." required></textarea></label>
             </div>
-            <button class="btn btn-primary" type="button">Submit Enquiry</button>
-            <p class="form-note">Static website note: connect this area to Google Forms, email routing or another enquiry tool when publishing.</p>
+            <button class="btn btn-primary" type="submit">Submit Enquiry</button>
+            <p class="form-note">The first submission may require email confirmation for marshalljaiden35@gmail.com before messages are delivered.</p>
+            <noscript><p class="form-note">JavaScript is disabled, so the confirmation page redirect may be handled by the form provider.</p></noscript>
           </form>
         </div>
       </div>
@@ -980,12 +987,12 @@
             <div class="section-kicker">Privacy Policy</div>
             <h2>Simple privacy information for website enquiries.</h2>
           </div>
-          <p>This plain-language policy is written for a small company website and can be adapted before publishing.</p>
+          <p>This plain-language policy is written for a small company website using a static enquiry form on GitHub Pages.</p>
         </div>
         <div class="panel">
           <p>LONGBRIDGE ELECTRICAL SERVICES LTD may collect contact details when users submit an enquiry through this website or an embedded enquiry form. This may include a name, email address, phone number, service requirement and message.</p>
           <p>These details are used only to respond to the enquiry, discuss the requested service and provide practical follow-up where appropriate. The company does not need sensitive personal information for a general website enquiry, and visitors should avoid sending unnecessary confidential details through a contact form.</p>
-          <p>If this website is adapted for Google Sites, any embedded Google Form or third-party contact tool may have its own privacy settings and data handling options. The site owner should review those settings before publishing.</p>
+          <p>On GitHub Pages, the enquiry form may be processed by a third-party static form service so the message can be delivered by email. The site owner should review the final form provider settings before publishing.</p>
         </div>
       </div>
     </section>
@@ -1008,5 +1015,12 @@
       </div>
     </div>
   </footer>
+  <script>
+    (function () {
+      var nextUrl = document.getElementById("form-next-url");
+      if (!nextUrl) return;
+      nextUrl.value = new URL("thank-you.html", window.location.href).href;
+    })();
+  </script>
 </body>
 </html>

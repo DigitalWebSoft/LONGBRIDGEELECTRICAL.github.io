@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thank You | LONGBRIDGE ELECTRICAL SERVICES LTD</title>
+  <meta name="description" content="Thank you for contacting LONGBRIDGE ELECTRICAL SERVICES LTD.">
+  <style>
+    :root {
+      --navy: #0b1f3a;
+      --ink: #162235;
+      --muted: #657287;
+      --line: #dbe2ea;
+      --soft: #f3f6f9;
+      --white: #ffffff;
+      --amber: #f4a51c;
+      --radius: 8px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 28px;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background:
+        linear-gradient(135deg, rgba(11, 31, 58, 0.92), rgba(11, 31, 58, 0.76)),
+        url("assets/longbridge-hero.png") center / cover no-repeat;
+    }
+
+    main {
+      width: min(720px, 100%);
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.24);
+      padding: clamp(28px, 6vw, 52px);
+    }
+
+    .mark {
+      width: 52px;
+      height: 52px;
+      border-radius: 7px;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy) 58%, var(--amber) 58%, var(--amber) 100%);
+      color: var(--white);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      margin-bottom: 22px;
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      color: var(--navy);
+      font-size: clamp(32px, 6vw, 48px);
+      line-height: 1.1;
+    }
+
+    p {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      margin-top: 10px;
+      padding: 0 20px;
+      border-radius: 7px;
+      background: var(--amber);
+      color: #111827;
+      font-weight: 800;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="mark">LB</div>
+    <h1>Thank you for your enquiry.</h1>
+    <p>Your message has been submitted to LONGBRIDGE ELECTRICAL SERVICES LTD. A member of the team can review the enquiry and respond using the contact details provided.</p>
+    <p>If this is the first submission from the website, the receiving email address may need to confirm delivery with the form provider before enquiries arrive in the inbox.</p>
+    <a href="index.html#contact">Back to Contact</a>
+  </main>
+</body>
+</html>
